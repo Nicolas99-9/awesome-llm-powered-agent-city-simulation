@@ -37,6 +37,7 @@ Our goal with this project is to build an exhaustive collection of awesome resou
 | 2025 | CrimeMind: Simulating Urban Crime with Multi‑Modal LLM Agents                                                              | [paper](https://arxiv.org/abs/2506.05981)                       |
 | 2025 | Exploring Traffic Simulation and Cybersecurity Strategies Using Large Language Models                                      | [paper](https://arxiv.org/abs/2506.16699)                       |
 | 2024 | GenSim: A General Social Simulation Platform with Large Language Model‑Based Agents                                        | [paper](https://arxiv.org/abs/2410.04360)                       |
+| 2025 | Implicit Behavioral Alignment of Language Agents in High-Stakes Crowd Simulations                                          | [paper](https://arxiv.org/abs/2509.16457) (EMNLP 2025)          |
 | 2025 | Incorporating LLMs for Large‑Scale Urban Complex Mobility Simulation                                                       | [paper](https://arxiv.org/abs/2505.21880)                       |
 | 2025 | LLM‑Based Social Simulations Require a Boundary                                                                            | [paper](https://arxiv.org/abs/2506.19806) (position paper)      |
 | 2024 | OpenCity: A Scalable Platform to Simulate Urban Activities with Massive LLM Agents                                         | [paper](https://arxiv.org/abs/2410.21286)                       |
